@@ -1,62 +1,6 @@
 [
 {
 "ts": "2026-11-09T23:55:16Z",
-"bill": "HB 820",
-"category": "Uncategorized",
-"event": "caption_changed",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 821",
-"category": "Energy & Utilities",
-"event": "caption_changed",
-"was": "Energy & Utilities"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 824",
-"category": "Uncategorized",
-"event": "caption_changed",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 829",
-"category": "Energy & Utilities",
-"event": "caption_changed",
-"was": "Energy & Utilities"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 849",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 850",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 852",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 853",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
 "bill": "HB 855",
 "category": "Health Care",
 "event": "text_posted",
@@ -6998,5 +6942,61 @@
 "category": "Business, Finance & Insurance",
 "event": "text_posted",
 "was": "Business, Finance & Insurance"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1276",
+"category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1277",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1278",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1279",
+"category": "Abortion & Reproductive Health",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1280",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "HB 1281",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "SB 475",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-23T21:43:22Z",
+"bill": "SB 476",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
 }
 ]
