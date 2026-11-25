@@ -1,62 +1,6 @@
 [
 {
 "ts": "2026-11-09T23:55:16Z",
-"bill": "HB 855",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 856",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Labor & Occupations"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 857",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 858",
-"category": "Elections & Voting",
-"event": "text_posted",
-"was": "Elections & Voting"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 859",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 861",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Labor & Occupations"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 864",
-"category": "Local Government & Special Districts",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 865",
-"category": "Courts & Civil Law",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
 "bill": "HB 866",
 "category": "Abortion & Reproductive Health",
 "event": "text_posted",
@@ -6995,6 +6939,62 @@
 {
 "ts": "2026-11-23T21:43:22Z",
 "bill": "SB 476",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1282",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1283",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1284",
+"category": "Taxes & State Budget",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1285",
+"category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1286",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1287",
+"category": "Human Services & Family",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1288",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-11-25T00:59:49Z",
+"bill": "HB 1289",
 "category": "Health Care",
 "event": "new",
 "basis": "text"
