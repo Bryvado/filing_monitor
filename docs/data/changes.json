@@ -1,13 +1,6 @@
 [
 {
 "ts": "2026-11-09T23:55:16Z",
-"bill": "HB 896",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Transportation"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
 "bill": "HB 897",
 "category": "Criminal Justice & Public Safety",
 "event": "text_posted",
@@ -6996,6 +6989,13 @@
 "ts": "2026-11-30T22:20:08Z",
 "bill": "HJR 80",
 "category": "Public Education",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-01T11:08:27Z",
+"bill": "HB 1308",
+"category": "Taxes & State Budget",
 "event": "new",
 "basis": "caption"
 }
