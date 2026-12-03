@@ -1,314 +1,6 @@
 [
 {
 "ts": "2026-11-09T23:55:16Z",
-"bill": "HB 918",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 919",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 920",
-"category": "Higher Education",
-"event": "text_posted",
-"was": "Higher Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 921",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 922",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Housing & Land Use"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 927",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Transportation"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 933",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Labor & Occupations"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 935",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Courts & Civil Law"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 937",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 938",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Transportation"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 939",
-"category": "Higher Education",
-"event": "text_posted",
-"was": "Higher Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 945",
-"category": "Criminal Justice & Public Safety",
-"event": "caption_changed",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 949",
-"category": "State Government & Ethics",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 951",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Transportation"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 952",
-"category": "Uncategorized",
-"event": "caption_changed",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 965",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 966",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Courts & Civil Law"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 967",
-"category": "Elections & Voting",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 968",
-"category": "Public Education",
-"event": "caption_changed",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 969",
-"category": "Elections & Voting",
-"event": "text_posted",
-"was": "Elections & Voting"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 971",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Transportation"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 972",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Labor & Occupations"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 973",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 974",
-"category": "Taxes & State Budget",
-"event": "text_posted",
-"was": "Taxes & State Budget"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 975",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 977",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 978",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 979",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 981",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1005",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1006",
-"category": "Uncategorized",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1007",
-"category": "Criminal Justice & Public Safety",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1008",
-"category": "Criminal Justice & Public Safety",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1009",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "HB 1010",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 34",
-"category": "Energy & Utilities",
-"event": "text_posted",
-"was": "Energy & Utilities"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 109",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 114",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 143",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 148",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 149",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 150",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 151",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 152",
-"category": "Abortion & Reproductive Health",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
 "bill": "SB 153",
 "category": "Labor & Occupations",
 "event": "text_posted",
@@ -6998,5 +6690,313 @@
 "category": "Labor & Occupations",
 "event": "new",
 "basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1324",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1325",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1326",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1327",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1328",
+"category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1329",
+"category": "Disasters & Emergency Management",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1330",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1331",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1332",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1333",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1334",
+"category": "Commemorative & State Symbols",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1335",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1336",
+"category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1337",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1338",
+"category": "Labor & Occupations",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1339",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1340",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1341",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1342",
+"category": "Labor & Occupations",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1343",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1344",
+"category": "Property Tax",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1345",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1346",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1347",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1348",
+"category": "Water & Environment",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1349",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1350",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1351",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1352",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1353",
+"category": "Abortion & Reproductive Health",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1354",
+"category": "Higher Education",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1355",
+"category": "Disasters & Emergency Management",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1356",
+"category": "Human Services & Family",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1357",
+"category": "Alcohol, Gambling & Cannabis",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1358",
+"category": "Human Services & Family",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1359",
+"category": "Human Services & Family",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1360",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1361",
+"category": "Public Education",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1362",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1363",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1364",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HB 1365",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "HJR 83",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-03T11:41:48Z",
+"bill": "SB 376",
+"category": "Criminal Justice & Public Safety",
+"event": "caption_changed",
+"was": "State Government & Ethics"
 }
 ]
