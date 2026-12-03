@@ -47,6 +47,10 @@ The collector stores each bill's coauthors (and sponsors/cosponsors once bills c
 
 The dashboard is styled after the printed Texas bill: Courier (Courier Prime, OFL) for bill numbers, labels and row numbering, Verdana for reading text as on the Legislature's own filed-bills reports, and color only from the state flag (Pantone 281 and 193, Gov't Code 3100.002). Map shading uses tints of the flag blue. Explanations sit beside the thing they explain instead of in a central guide.
 
-## Past sessions and comparison
+## Past sessions, comparison and turnover
 
-`tools/legiscan_sessions.py` reads LegiScan's public Texas datasets (needs a free `LEGISCAN_API_KEY`) and writes one compact file per regular session to `docs/data/sessions/`. The Network section's *Compare sessions* view draws two sessions together: shared ties stay grey, new ties turn black, lapsed ties turn dashed. Members match across sessions by surname and first name. Past topics use bill captions only. Past-session data comes from LegiScan under CC BY 4.0. The `past-sessions` workflow reruns the fetch on demand when the `LEGISCAN_API_KEY` secret exists.
+The Network section shows one chamber and one session at a time, from the 85th to the live 90th, with a list beside it of who won a seat, retired, sought another office or lost since the session before. *Compare with* draws two sessions side by side with members pinned in place.
+
+- `tools/legiscan_sessions.py` reads LegiScan's public Texas datasets (needs a free `LEGISCAN_API_KEY`) into `docs/data/sessions/<label>.json`. The `past-sessions` workflow reruns it on demand. LegiScan data is CC BY 4.0.
+- `tools/roster_2026.py <page.txt>` aligns the House roster in `members.json` with the November 2026 results table on Wikipedia.
+- `tools/turnover.py` compares consecutive rosters and reads reasons for leaving from Wikipedia's election pages into `docs/data/sessions/turnover.json`.

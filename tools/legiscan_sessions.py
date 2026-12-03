@@ -65,6 +65,12 @@ def build(zbytes, lab):
         rows.append({"id": f"{btype} {num}", "chamber": "House" if btype[0] == "H" else "Senate",
                      "au": au, "co": co, "category": monitor.classify(title, None)["category"],
                      "filed": next((h["date"] for h in b.get("history", [])), None)})
+    votes = {}   # LegiScan's role can lag a member who changed chambers, so trust the bills they author
+    for r in rows:
+        for pid in r["au"]:
+            votes.setdefault(pid, {"House": 0, "Senate": 0})[r["chamber"]] += 1
+    for pid, v in votes.items():
+        members[pid]["chamber"] = max(v, key=v.get)
     rows.sort(key=lambda r: (r["id"].split()[0], int(r["id"].split()[1])))
     return {"session": lab, "members": sorted(members.values(), key=lambda m: (m["chamber"], m["district"] or 0)),
             "bills": rows}
