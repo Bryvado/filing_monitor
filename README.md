@@ -46,3 +46,7 @@ The collector stores each bill's coauthors (and sponsors/cosponsors once bills c
 ## Look
 
 The dashboard is styled after the printed Texas bill: Courier (Courier Prime, OFL) for bill numbers, labels and row numbering, Verdana for reading text as on the Legislature's own filed-bills reports, and color only from the state flag (Pantone 281 and 193, Gov't Code 3100.002). Map shading uses tints of the flag blue. Explanations sit beside the thing they explain instead of in a central guide.
+
+## Past sessions and comparison
+
+`tools/legiscan_sessions.py` reads LegiScan's public Texas datasets (needs a free `LEGISCAN_API_KEY`) and writes one compact file per regular session to `docs/data/sessions/`. The Network section's *Compare sessions* view draws two sessions together: shared ties stay grey, new ties turn black, lapsed ties turn dashed. Members match across sessions by surname and first name. Past topics use bill captions only. Past-session data comes from LegiScan under CC BY 4.0. The `past-sessions` workflow reruns the fetch on demand when the `LEGISCAN_API_KEY` secret exists.

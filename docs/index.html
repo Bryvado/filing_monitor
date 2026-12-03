@@ -130,6 +130,25 @@
         <div class="small" id="unplaced" style="margin-top:6px"></div>
       </div>
       <div id="netwrap" hidden>
+        <div class="seg" id="netmode" style="margin-bottom:10px"><button data-m="live" class="on">This session</button><button data-m="cmp">Compare sessions</button></div>
+        <div id="cmpwrap" hidden>
+          <p class="small" style="margin:0 0 8px">Pick two sessions to see which partnerships last. Members who sign bills together in both sessions keep a solid line; lapsed partnerships turn dashed and new ones turn black.</p>
+          <div class="filters" style="margin-bottom:8px">
+            <label class="small">Earlier <select id="cmpA" aria-label="Earlier session"></select></label>
+            <label class="small">Later <select id="cmpB" aria-label="Later session"></select></label>
+            <label class="small">Show ties with at least <select id="cmpT" aria-label="Minimum shared bills"></select> shared bills</label>
+          </div>
+          <div class="small" id="cmpnote" style="margin-bottom:8px"></div>
+          <div id="cmpbox" style="position:relative">
+            <svg id="cmp" style="width:100%;height:560px;border:1px solid #000;background:#fff;touch-action:none"></svg>
+            <div class="small" style="position:absolute;left:10px;top:10px;width:250px;background:#fff;border:1px solid #000;padding:8px 10px;line-height:1.4;pointer-events:none">
+              <svg width="240" height="92" aria-hidden="true" style="display:block"><line x1="3" y1="9" x2="33" y2="9" stroke="#000" stroke-opacity=".35" stroke-width="2"/><text x="40" y="13" font-size="12">in both sessions</text><line x1="3" y1="29" x2="33" y2="29" stroke="#000" stroke-width="2"/><text x="40" y="33" font-size="12">new in the later session</text><line x1="3" y1="49" x2="33" y2="49" stroke="#000" stroke-opacity=".5" stroke-width="2" stroke-dasharray="4 3"/><text x="40" y="53" font-size="12">only in the earlier session</text><circle cx="8" cy="73" r="5" fill="#00205B"/><circle cx="24" cy="73" r="5" fill="#fff" stroke="#00205B" stroke-width="1.5"/><text x="40" y="77" font-size="12">serves in both / one only</text></svg>
+              <div>Color shows party. Hollow marks served in only one of the two sessions. Squares are senators.</div></div>
+          </div>
+          <div id="cmpstats" style="margin-top:14px"></div>
+          <div id="cmpmov" style="margin-top:14px"></div>
+          <p class="small" style="margin-top:10px">Past topics come from each bill's caption alone. Past sessions use data from LegiScan.</p>
+        </div>
         <div class="small" id="netnote" style="margin-bottom:8px"></div>
         <div id="netbox" style="position:relative">
           <svg id="net"></svg>
@@ -150,7 +169,7 @@
       <button id="more" hidden>Show more</button>
     </section>
   </div>
-  <footer>This site reads the Texas Legislature Online public files. <a href="method.html">See how this site works.</a> OpenFreeMap and OpenStreetMap contributors supply the map.</footer>
+  <footer>This site reads the Texas Legislature Online public files, and past sessions come from <a href="https://legiscan.com/">LegiScan</a> (CC BY 4.0). <a href="method.html">See how this site works.</a> OpenFreeMap and OpenStreetMap contributors supply the map.</footer>
 </main>
 <script>
 const $ = id => document.getElementById(id);
@@ -229,7 +248,7 @@ function draw() {
     q && `<button class="chip" data-clear="q">Search: “${esc(q)}” ✕</button>`].filter(Boolean);
   $("distchip").innerHTML = chips.join("") + (chips.length || ch || ba ? '<button class="chip clear" data-clear="all">Clear all</button>' : "");
   if (view === "map") drawMap(base);
-  if (view === "net") drawNet(base);
+  if (view === "net") { if (netMode === "cmp") drawCmp(); else drawNet(base); }
   const num = (a, b) => a.type.localeCompare(b.type) || a.number - b.number;
   r.sort(so === "num" ? num
     : so === "conf" ? (a, b) => a.confidence - b.confidence || num(a, b)
@@ -408,6 +427,139 @@ function drawNet(base) {
     .on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); if (Math.hypot(e.x - d.x, e.y - d.y) < 1 && !d.moved) { d.fx = d.fy = null; } d.moved = false; netRestyle(); }));
   netRestyle();
 }
+
+// --- compare sessions --------------------------------------------------------------
+let netMode = "live", sessIndex = null, cmpPos = {}, cmpT = null, cmpTouched = false;
+const sessCache = {};
+const pkey = m => norm(m.family) + "|" + norm(m.given).slice(0, 3);
+function prepSession(label, ms, bs) {
+  return {label, bills: bs, active: new Set(bs.flatMap(b => b.au.concat(b.co)).map(m => m.key)), members: ms};
+}
+function loadSession(label) {
+  if (sessCache[label]) return sessCache[label];
+  if (label === "90R") {
+    members.forEach(m => m.key = pkey(m));
+    const res = (b, f) => (b[f] || []).map(a => matchAuthor(a, b.chamber)).filter(Boolean);
+    return sessCache[label] = Promise.resolve(prepSession(label, members,
+      bills.map(b => ({chamber: b.chamber, category: b.category, au: res(b, "authors"), co: res(b, "coauthors")}))));
+  }
+  return sessCache[label] = get("sessions/" + label + ".json").then(d => {
+    const M = {}; d.members.forEach(m => { m.key = pkey(m); M[m.pid] = m; });
+    return prepSession(label, d.members, d.bills.map(b => ({chamber: b.chamber, category: b.category,
+      au: b.au.map(p => M[p]).filter(Boolean), co: b.co.map(p => M[p]).filter(Boolean)})));
+  });
+}
+function sessGraph(S) {
+  const nodes = {}, edges = {};
+  const nd = m => nodes[m.key] || (nodes[m.key] = {key: m.key, m, n: 0, deg: 0});
+  const pair = (x, y) => { if (x.key === y.key) return; const k = x.key < y.key ? x.key + "~" + y.key : y.key + "~" + x.key;
+    edges[k] = (edges[k] || 0) + 1; nd(x); nd(y); };
+  let tot = 0, joint = 0;
+  for (const b of S.bills) {
+    if (cat && b.category !== cat) continue;
+    tot++; if (b.au.length > 1 || b.co.length) joint++;
+    b.au.forEach((x, i) => { nd(x).n++; b.au.slice(i + 1).forEach(y => pair(x, y)); b.co.forEach(y => pair(x, y)); });
+  }
+  for (const k in edges) { const [a, b] = k.split("~"); nodes[a].deg++; nodes[b].deg++; }
+  return {nodes, edges, tot, joint};
+}
+function cmpOptions() {
+  const opts = sessIndex.map(r => r.session).concat("90R");
+  const lab = s => s.replace(/R$/, "") + (s === "90R" ? " (live)" : "");
+  const fill = (el, val) => { el.innerHTML = opts.map(o => `<option value="${o}"${o === val ? " selected" : ""}>${lab(o)}</option>`).join(""); };
+  if (!$("cmpA").options.length) { fill($("cmpA"), "88R"); fill($("cmpB"), "89R"); }
+}
+function drawCmp() {
+  if (!sessIndex) { get("sessions/index.json").then(i => { sessIndex = i; cmpOptions(); drawCmp(); })
+      .catch(() => { $("cmpnote").textContent = "Past sessions have not loaded yet. Try again in a few minutes."; }); return; }
+  const a = $("cmpA").value, b = $("cmpB").value;
+  Promise.all([loadSession(a), loadSession(b)]).then(([A, B]) => {
+    if (netMode !== "cmp" || a !== $("cmpA").value || b !== $("cmpB").value) return;
+    const gA = sessGraph(A), gB = sessGraph(B), keys = new Set(Object.keys(gA.edges).concat(Object.keys(gB.edges)));
+    // pick the loosest threshold that keeps the picture readable, unless the reader chose one
+    const maxW = k => Math.max(gA.edges[k] || 0, gB.edges[k] || 0), TS = [1, 2, 3, 5, 8, 12, 20, 30, 50];
+    if (!cmpTouched) cmpT = TS.find(t => [...keys].filter(k => maxW(k) >= t).length <= 1200) || 50;
+    $("cmpT").innerHTML = TS.map(t => `<option${t === cmpT ? " selected" : ""}>${t}</option>`).join("");
+    const person = {}; for (const g of [gA, gB]) for (const n of Object.values(g.nodes)) (person[n.key] || (person[n.key] = {key: n.key, m: n.m}));
+    for (const g of [gA, gB]) for (const n of Object.values(g.nodes)) person[n.key].m = n.m;   // later session's party, chamber and district win
+    const L = [...keys].filter(k => maxW(k) >= cmpT).map(k => { const [s0, t0] = k.split("~");
+      return {source: s0, target: t0, w: maxW(k), st: gA.edges[k] && gB.edges[k] ? "both" : gB.edges[k] ? "new" : "old"}; });
+    const used = new Set(L.flatMap(l => [l.source, l.target]));
+    const N = [...used].map(k => Object.assign({id: k, m: person[k].m, nA: (gA.nodes[k] || {}).n || 0, nB: (gB.nodes[k] || {}).n || 0,
+      inA: A.active.has(k), inB: B.active.has(k)}, cmpPos[k]));
+    // --- summary numbers
+    const stat = (g, S) => { const ks = Object.keys(g.edges).filter(k => g.edges[k] >= cmpT); let cross = 0, dr = 0;
+      for (const k of ks) { const [x, y] = k.split("~"), px = g.nodes[x].m.party, py = g.nodes[y].m.party;
+        if ((px === "D" && py === "R") || (px === "R" && py === "D")) cross++; if ("DR".includes(px) && "DR".includes(py)) dr++; }
+      const act = new Set(ks.flatMap(k => k.split("~"))).size;
+      return {act, ties: ks.length, avg: act ? 2 * ks.length / act : 0, cross: dr ? cross / dr : 0, joint: g.tot ? g.joint / g.tot : 0, tot: g.tot}; };
+    const sA = stat(gA, A), sB = stat(gB, B);
+    const both = k => A.active.has(k) && B.active.has(k);
+    const eligible = Object.keys(gA.edges).filter(k => gA.edges[k] >= cmpT && k.split("~").every(both));
+    const repeat = eligible.length ? eligible.filter(k => (gB.edges[k] || 0) >= cmpT).length / eligible.length : null;
+    const pc = x => (100 * x).toFixed(0) + "%", f1 = x => x.toFixed(1), nf = x => x.toLocaleString();
+    const young = [sA, sB].some(x => x.tot < 2500) && [a, b].includes("90R");
+    $("cmpnote").textContent = `${N.length} members, ${L.length} ties shown${cat ? " in " + cat : ""}.`
+      + (young ? " The 90th session has just begun, so most of its partnerships are still ahead." : "");
+    const tr = (l, x, y, tip) => `<tr><td>${l}${tip ? `<div class="small">${tip}</div>` : ""}</td><td>${x}</td><td>${y}</td></tr>`;
+    $("cmpstats").innerHTML = `<table><thead><tr><th>Measure</th><th>${esc(a.replace(/R$/, ""))}</th><th>${esc(b.replace(/R$/, ""))}</th></tr></thead><tbody>`
+      + tr("Bills counted", nf(sA.tot), nf(sB.tot))
+      + tr("Bills with joint authors or coauthors", pc(sA.joint), pc(sB.joint), "Bills that more than one member signed.")
+      + tr("Members with a strong tie", nf(sA.act), nf(sB.act))
+      + tr("Ties between members", nf(sA.ties), nf(sB.ties), "A tie is a pair of members who share at least " + cmpT + " bill" + (cmpT === 1 ? "" : "s") + ".")
+      + tr("Average ties per member", f1(sA.avg), f1(sB.avg))
+      + tr("Ties across party lines", pc(sA.cross), pc(sB.cross), "Share of ties that join a Democrat and a Republican.")
+      + `</tbody></table>` + (repeat == null ? "" : `<p class="small" style="margin-top:8px">${pc(repeat)} of the earlier session's ties between members who served in both sessions return in the later one at the same strength.</p>`);
+    // --- movers: members who sat in both sessions
+    const dg = g => { const o = {}; for (const k in g.edges) if (g.edges[k] >= cmpT) for (const x of k.split("~")) o[x] = (o[x] || 0) + 1; return o; }, dA = dg(gA), dB = dg(gB);
+    const mv = Object.keys(person).filter(both).map(k => ({k, m: person[k].m, a: dA[k] || 0, b: dB[k] || 0}))
+      .map(x => Object.assign(x, {d: x.b - x.a}));
+    const li = x => `<li>${esc(x.m.family)} (${esc(x.m.party)}) ${x.a} → ${x.b}</li>`;
+    const up = mv.slice().sort((p, q) => q.d - p.d).slice(0, 6).filter(x => x.d > 0), dn = mv.slice().sort((p, q) => p.d - q.d).slice(0, 6).filter(x => x.d < 0);
+    $("cmpmov").innerHTML = (up.length || dn.length) ? `<div style="display:flex;gap:40px;flex-wrap:wrap"><div><b class="mono">Gained the most ties</b><ul style="margin:6px 0 0;padding-left:18px">${up.map(li).join("")}</ul></div>`
+      + `<div><b class="mono">Lost the most ties</b><ul style="margin:6px 0 0;padding-left:18px">${dn.map(li).join("")}</ul></div></div>` : "";
+    // --- picture
+    const svg = d3.select("#cmp"), W = svg.node().clientWidth || 800, H = 560;
+    svg.selectAll("*").remove();
+    if (!N.length) return;
+    const g = svg.append("g"), r = d => 3 + Math.sqrt(d.nB || d.nA) * 0.55;
+    const line = g.selectAll("line").data(L).join("line").attr("stroke", "#000")
+      .attr("stroke-opacity", d => d.st === "both" ? 0.22 : d.st === "new" ? 0.75 : 0.5)
+      .attr("stroke-dasharray", d => d.st === "old" ? "4 3" : null);
+    const circ = g.selectAll("path").data(N).join("path");
+    circ.append("title").text(d => `${d.m.name} (${d.m.party}), ${d.m.chamber} District ${d.m.district}\n${d.nA} bills authored in ${a}, ${d.nB} in ${b}`);
+    const lab = g.selectAll("text").data(N).join("text").text(d => d.m.family);
+    N.slice().sort((p, q) => (q.nA + q.nB) - (p.nA + p.nB)).forEach((d, i) => d.rank = i);
+    let T = d3.zoomIdentity;
+    const place = () => { const k = T.k, rs = d => r(d) / Math.pow(k, 0.65);
+      line.attr("x1", d => d.source.x).attr("y1", d => d.source.y).attr("x2", d => d.target.x).attr("y2", d => d.target.y)
+        .attr("stroke-width", d => Math.min(5, 0.6 + d.w * 0.5) / Math.pow(k, 0.8));
+      circ.attr("transform", d => `translate(${d.x},${d.y})`)
+        .attr("d", d => { const q = r(d) / Math.pow(k, 0.65); return d3.symbol(d.m.chamber === "Senate" ? d3.symbolSquare : d3.symbolCircle, Math.PI * q * q)(); })
+        .attr("stroke-width", 1.5 / k);
+      lab.attr("x", d => d.x + rs(d) + 3 / k).attr("y", d => d.y + 3.5 / k).style("font-size", 11 / k + "px")
+        .style("display", d => k >= 2.4 || d.rank < (k < 1 ? 8 : k < 1.6 ? 14 : 30) ? null : "none"); };
+    const col = d => d.m.party === "D" ? "#00205B" : d.m.party === "R" ? "#BF0A30" : "#888";
+    circ.attr("fill", d => d.inA && d.inB ? col(d) : "#fff").attr("stroke", col).style("cursor", "default");
+    const zoom = d3.zoom().scaleExtent([0.3, 12]).on("zoom", e => { T = e.transform; g.attr("transform", T); place(); });
+    svg.call(zoom).on("dblclick.zoom", null);
+    const sim = d3.forceSimulation(N)
+      .force("link", d3.forceLink(L).id(d => d.id).distance(60).strength(l => Math.min(0.9, 0.06 + l.w * 0.02)))
+      .force("charge", d3.forceManyBody().strength(-260)).force("collide", d3.forceCollide().radius(d => r(d) + 3))
+      .force("x", d3.forceX(W / 2).strength(0.06)).force("y", d3.forceY(H / 2).strength(0.08));
+    sim.stop(); sim.tick(Object.keys(cmpPos).length ? 80 : 260);
+    for (const d of N) cmpPos[d.id] = {x: d.x, y: d.y};
+    const xs = d3.extent(N, d => d.x), ys = d3.extent(N, d => d.y);
+    const k = Math.max(0.3, Math.min(4, (W - 120) / Math.max(40, xs[1] - xs[0]), (H - 100) / Math.max(40, ys[1] - ys[0])));
+    svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(xs[0] + xs[1]) / 2, -(ys[0] + ys[1]) / 2));
+  });
+}
+$("netmode").onclick = e => { const b = e.target.closest("button"); if (!b) return; netMode = b.dataset.m;
+  for (const x of $("netmode").children) x.classList.toggle("on", x === b);
+  $("cmpwrap").hidden = netMode !== "cmp"; $("netbox").hidden = $("netnote").hidden = $("member").hidden = netMode === "cmp";
+  if (netMode === "live") $("member").hidden = !selM; draw(); };
+$("cmpA").onchange = $("cmpB").onchange = () => { cmpPos = {}; cmpTouched = false; drawCmp(); };
+$("cmpT").onchange = e => { cmpT = +e.target.value; cmpTouched = true; drawCmp(); };
 
 // --- member panel -------------------------------------------------------------------
 // stacked segments are tints of flag blue, darkest for the largest group; "Other" is paper with an outline

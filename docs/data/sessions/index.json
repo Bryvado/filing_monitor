@@ -1,0 +1,37 @@
+[
+ {
+  "session": "85R",
+  "name": "85th Legislature Regular Session",
+  "year": 2017,
+  "bills": 6800,
+  "members": 180
+ },
+ {
+  "session": "86R",
+  "name": "86th Legislature Regular Session",
+  "year": 2019,
+  "bills": 7542,
+  "members": 180
+ },
+ {
+  "session": "87R",
+  "name": "87th Legislature Regular Session",
+  "year": 2021,
+  "bills": 7148,
+  "members": 181
+ },
+ {
+  "session": "88R",
+  "name": "88th Legislature Regular Session",
+  "year": 2023,
+  "bills": 8345,
+  "members": 180
+ },
+ {
+  "session": "89R",
+  "name": "89th Legislature Regular Session",
+  "year": 2025,
+  "bills": 9014,
+  "members": 180
+ }
+]
