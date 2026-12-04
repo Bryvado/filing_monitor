@@ -1,27 +1,6 @@
 [
 {
 "ts": "2026-11-09T23:55:16Z",
-"bill": "SB 234",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 235",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
-"bill": "SB 238",
-"category": "Water & Environment",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-09T23:55:16Z",
 "bill": "SB 239",
 "category": "Transportation",
 "event": "text_posted",
@@ -6996,6 +6975,27 @@
 "ts": "2026-12-04T07:25:21Z",
 "bill": "SB 485",
 "category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-04T16:20:36Z",
+"bill": "HB 1374",
+"category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-04T16:20:36Z",
+"bill": "HB 1375",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-04T16:20:36Z",
+"bill": "HB 1376",
+"category": "Agriculture & Wildlife",
 "event": "new",
 "basis": "text"
 }

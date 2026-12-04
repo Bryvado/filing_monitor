@@ -1,26 +1,26 @@
 {
  "session": "90R",
- "total": 1793,
- "with_text": 1715,
+ "total": 1796,
+ "with_text": 1718,
  "by_category": {
   "Criminal Justice & Public Safety": 236,
   "Health Care": 216,
   "Public Education": 209,
-  "Local Government & Special Districts": 96,
+  "Local Government & Special Districts": 97,
   "Elections & Voting": 95,
   "Transportation": 94,
   "State Government & Ethics": 89,
   "Human Services & Family": 86,
   "Labor & Occupations": 72,
-  "Business, Finance & Insurance": 66,
+  "Business, Finance & Insurance": 67,
   "Property Tax": 62,
   "Housing & Land Use": 57,
   "Higher Education": 57,
   "Water & Environment": 57,
   "Energy & Utilities": 53,
   "Taxes & State Budget": 47,
+  "Agriculture & Wildlife": 30,
   "Technology & Privacy": 30,
-  "Agriculture & Wildlife": 29,
   "Courts & Civil Law": 29,
   "Alcohol, Gambling & Cannabis": 26,
   "Firearms": 16,
@@ -31,6 +31,6 @@
   "Immigration & Border": 10,
   "Civil Rights & Discrimination": 8
  },
- "checked": "2026-12-04T07:25:21Z",
- "last_change": "2026-12-04T07:25:21Z"
+ "checked": "2026-12-04T16:20:36Z",
+ "last_change": "2026-12-04T16:20:36Z"
 }
