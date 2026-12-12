@@ -1,20 +1,6 @@
 [
 {
 "ts": "2026-11-10T21:24:50Z",
-"bill": "HB 386",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 509",
-"category": "Business, Finance & Insurance",
-"event": "text_posted",
-"was": "Business, Finance & Insurance"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
 "bill": "HB 510",
 "category": "Technology & Privacy",
 "event": "text_posted",
@@ -6996,6 +6982,20 @@
 "ts": "2026-12-11T20:41:21Z",
 "bill": "SB 521",
 "category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-12T10:46:27Z",
+"bill": "HB 1469",
+"category": "Local Government & Special Districts",
+"event": "text_posted",
+"was": "Local Government & Special Districts"
+},
+{
+"ts": "2026-12-12T10:46:27Z",
+"bill": "HB 1473",
+"category": "Higher Education",
 "event": "new",
 "basis": "text"
 }

@@ -1,7 +1,7 @@
 {
  "session": "90R",
- "total": 1932,
- "with_text": 1852,
+ "total": 1933,
+ "with_text": 1854,
  "by_category": {
   "Criminal Justice & Public Safety": 257,
   "Health Care": 231,
@@ -13,7 +13,7 @@
   "Elections & Voting": 97,
   "Labor & Occupations": 78,
   "Business, Finance & Insurance": 71,
-  "Higher Education": 68,
+  "Higher Education": 69,
   "Property Tax": 67,
   "Housing & Land Use": 62,
   "Water & Environment": 59,
@@ -31,6 +31,6 @@
   "Immigration & Border": 10,
   "Civil Rights & Discrimination": 8
  },
- "checked": "2026-12-11T20:41:21Z",
- "last_change": "2026-12-11T20:41:21Z"
+ "checked": "2026-12-12T10:46:27Z",
+ "last_change": "2026-12-12T10:46:27Z"
 }
