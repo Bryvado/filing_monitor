@@ -1,20 +1,6 @@
 [
 {
 "ts": "2026-11-10T21:24:50Z",
-"bill": "HB 936",
-"category": "Higher Education",
-"event": "caption_changed",
-"was": "Higher Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 941",
-"category": "Business, Finance & Insurance",
-"event": "text_posted",
-"was": "Business, Finance & Insurance"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
 "bill": "HB 942",
 "category": "Alcohol, Gambling & Cannabis",
 "event": "text_posted",
@@ -6996,6 +6982,20 @@
 "ts": "2026-12-17T01:22:30Z",
 "bill": "SB 531",
 "category": "Energy & Utilities",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-17T14:39:25Z",
+"bill": "HB 1521",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T14:39:25Z",
+"bill": "HB 1522",
+"category": "Criminal Justice & Public Safety",
 "event": "new",
 "basis": "caption"
 }
