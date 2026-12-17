@@ -1,69 +1,6 @@
 [
 {
 "ts": "2026-11-10T21:24:50Z",
-"bill": "HB 942",
-"category": "Alcohol, Gambling & Cannabis",
-"event": "text_posted",
-"was": "Alcohol, Gambling & Cannabis"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 943",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 944",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 946",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 947",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 948",
-"category": "Abortion & Reproductive Health",
-"event": "text_posted",
-"was": "Abortion & Reproductive Health"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 952",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 954",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 956",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
 "bill": "HB 959",
 "category": "Public Education",
 "event": "text_posted",
@@ -6998,5 +6935,68 @@
 "category": "Criminal Justice & Public Safety",
 "event": "new",
 "basis": "caption"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "HB 1523",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "HB 1524",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "HB 1526",
+"category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 530",
+"category": "Water & Environment",
+"event": "text_posted",
+"was": "Water & Environment"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 531",
+"category": "Water & Environment",
+"event": "text_posted",
+"was": "Energy & Utilities"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 532",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 533",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 534",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T19:24:30Z",
+"bill": "SB 535",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
 }
 ]
