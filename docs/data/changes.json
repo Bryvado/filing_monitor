@@ -1,55 +1,6 @@
 [
 {
 "ts": "2026-11-10T21:24:50Z",
-"bill": "HB 871",
-"category": "Property Tax",
-"event": "text_posted",
-"was": "Property Tax"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 872",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 880",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 925",
-"category": "Property Tax",
-"event": "text_posted",
-"was": "Property Tax"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 928",
-"category": "Technology & Privacy",
-"event": "text_posted",
-"was": "Technology & Privacy"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 930",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
-"bill": "HB 936",
-"category": "Higher Education",
-"event": "text_posted",
-"was": "Higher Education"
-},
-{
-"ts": "2026-11-10T21:24:50Z",
 "bill": "HB 936",
 "category": "Higher Education",
 "event": "caption_changed",
@@ -6998,5 +6949,54 @@
 "category": "Labor & Occupations",
 "event": "new",
 "basis": "text"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "HB 1512",
+"category": "Local Government & Special Districts",
+"event": "text_posted",
+"was": "Uncategorized"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "HB 1516",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "HB 1517",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "HB 1518",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "HB 1519",
+"category": "Technology & Privacy",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "SB 530",
+"category": "Water & Environment",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-17T01:22:30Z",
+"bill": "SB 531",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "caption"
 }
 ]
