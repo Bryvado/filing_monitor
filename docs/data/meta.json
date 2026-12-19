@@ -1,13 +1,13 @@
 {
  "session": "90R",
- "total": 2107,
+ "total": 2110,
  "with_text": 2016,
  "by_category": {
   "Criminal Justice & Public Safety": 279,
   "Health Care": 251,
   "Public Education": 238,
   "Local Government & Special Districts": 119,
-  "Human Services & Family": 110,
+  "Human Services & Family": 111,
   "State Government & Ethics": 108,
   "Transportation": 107,
   "Elections & Voting": 100,
@@ -20,9 +20,9 @@
   "Energy & Utilities": 64,
   "Taxes & State Budget": 58,
   "Agriculture & Wildlife": 38,
-  "Technology & Privacy": 35,
+  "Technology & Privacy": 36,
   "Courts & Civil Law": 32,
-  "Alcohol, Gambling & Cannabis": 27,
+  "Alcohol, Gambling & Cannabis": 28,
   "Firearms": 17,
   "Disasters & Emergency Management": 16,
   "Abortion & Reproductive Health": 15,
@@ -31,6 +31,6 @@
   "Commemorative & State Symbols": 12,
   "Civil Rights & Discrimination": 8
  },
- "checked": "2026-12-18T23:08:12Z",
- "last_change": "2026-12-18T23:08:12Z"
+ "checked": "2026-12-19T02:16:01Z",
+ "last_change": "2026-12-19T02:16:01Z"
 }

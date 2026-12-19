@@ -1,27 +1,6 @@
 [
 {
 "ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1090",
-"category": "Agriculture & Wildlife",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1091",
-"category": "Alcohol, Gambling & Cannabis",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1092",
-"category": "Local Government & Special Districts",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
 "bill": "HB 1093",
 "category": "Public Education",
 "event": "new",
@@ -6996,6 +6975,27 @@
 "ts": "2026-12-18T23:08:12Z",
 "bill": "SJR 20",
 "category": "Taxes & State Budget",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-19T02:16:01Z",
+"bill": "SB 613",
+"category": "Human Services & Family",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-19T02:16:01Z",
+"bill": "SB 614",
+"category": "Technology & Privacy",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-19T02:16:01Z",
+"bill": "SB 615",
+"category": "Alcohol, Gambling & Cannabis",
 "event": "new",
 "basis": "caption"
 }
