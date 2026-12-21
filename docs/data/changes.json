@@ -1,223 +1,6 @@
 [
 {
 "ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1093",
-"category": "Public Education",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1094",
-"category": "Civil Rights & Discrimination",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1095",
-"category": "Human Services & Family",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1096",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1097",
-"category": "Property Tax",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1098",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1099",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1100",
-"category": "Public Education",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1101",
-"category": "Housing & Land Use",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1102",
-"category": "Housing & Land Use",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1103",
-"category": "Uncategorized",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1104",
-"category": "Property Tax",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1105",
-"category": "Criminal Justice & Public Safety",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1106",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1107",
-"category": "Uncategorized",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1108",
-"category": "Housing & Land Use",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1109",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1110",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1111",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1112",
-"category": "Local Government & Special Districts",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1113",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1114",
-"category": "Business, Finance & Insurance",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1115",
-"category": "Business, Finance & Insurance",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1116",
-"category": "Business, Finance & Insurance",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1117",
-"category": "Business, Finance & Insurance",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1118",
-"category": "Business, Finance & Insurance",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1119",
-"category": "Veterans & Military",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1120",
-"category": "Agriculture & Wildlife",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1121",
-"category": "Uncategorized",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1122",
-"category": "Public Education",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1123",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
 "bill": "HB 1124",
 "category": "Public Education",
 "event": "new",
@@ -6998,5 +6781,222 @@
 "category": "Alcohol, Gambling & Cannabis",
 "event": "new",
 "basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1551",
+"category": "Human Services & Family",
+"event": "text_posted",
+"was": "Health Care"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1562",
+"category": "Uncategorized",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1563",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1564",
+"category": "Labor & Occupations",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1566",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1567",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1568",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1569",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1571",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1572",
+"category": "Public Education",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1573",
+"category": "Higher Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1574",
+"category": "Labor & Occupations",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1576",
+"category": "Health Care",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1577",
+"category": "Labor & Occupations",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1578",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1579",
+"category": "Taxes & State Budget",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1581",
+"category": "Property Tax",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1582",
+"category": "Immigration & Border",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1583",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1584",
+"category": "Higher Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1586",
+"category": "Firearms",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1587",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1588",
+"category": "Higher Education",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1589",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "HB 1591",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 610",
+"category": "Health Care",
+"event": "text_posted",
+"was": "Health Care"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 611",
+"category": "Taxes & State Budget",
+"event": "text_posted",
+"was": "Taxes & State Budget"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 612",
+"category": "Courts & Civil Law",
+"event": "text_posted",
+"was": "Labor & Occupations"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 613",
+"category": "Human Services & Family",
+"event": "text_posted",
+"was": "Human Services & Family"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 614",
+"category": "Technology & Privacy",
+"event": "text_posted",
+"was": "Technology & Privacy"
+},
+{
+"ts": "2026-12-21T19:30:04Z",
+"bill": "SB 615",
+"category": "Alcohol, Gambling & Cannabis",
+"event": "text_posted",
+"was": "Alcohol, Gambling & Cannabis"
 }
 ]
