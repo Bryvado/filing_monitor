@@ -1,159 +1,5 @@
 [
 {
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1124",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1125",
-"category": "Energy & Utilities",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1126",
-"category": "Labor & Occupations",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1127",
-"category": "Criminal Justice & Public Safety",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1128",
-"category": "Courts & Civil Law",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1129",
-"category": "Public Education",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1130",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1131",
-"category": "Transportation",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HB 1132",
-"category": "Local Government & Special Districts",
-"event": "new",
-"basis": "text"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 72",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 73",
-"category": "Health Care",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 74",
-"category": "Property Tax",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 75",
-"category": "Local Government & Special Districts",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 76",
-"category": "State Government & Ethics",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "HJR 77",
-"category": "State Government & Ethics",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "SB 334",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "SB 335",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "SB 337",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-12T19:48:42Z",
-"bill": "SB 338",
-"category": "Technology & Privacy",
-"event": "new",
-"basis": "caption"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 605",
-"category": "State Government & Ethics",
-"event": "text_posted",
-"was": "Technology & Privacy"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 776",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Firearms"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 877",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
 "ts": "2026-11-13T00:44:27Z",
 "bill": "HB 964",
 "category": "Housing & Land Use",
@@ -6998,5 +6844,159 @@
 "category": "Alcohol, Gambling & Cannabis",
 "event": "text_posted",
 "was": "Alcohol, Gambling & Cannabis"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1576",
+"category": "Health Care",
+"event": "text_posted",
+"was": "Health Care"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1577",
+"category": "Labor & Occupations",
+"event": "caption_changed",
+"was": "Labor & Occupations"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1579",
+"category": "Taxes & State Budget",
+"event": "text_posted",
+"was": "Taxes & State Budget"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1581",
+"category": "Property Tax",
+"event": "text_posted",
+"was": "Property Tax"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1582",
+"category": "Civil Rights & Discrimination",
+"event": "text_posted",
+"was": "Immigration & Border"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1586",
+"category": "Firearms",
+"event": "text_posted",
+"was": "Firearms"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1588",
+"category": "Higher Education",
+"event": "text_posted",
+"was": "Higher Education"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1592",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1593",
+"category": "Taxes & State Budget",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1594",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1596",
+"category": "Alcohol, Gambling & Cannabis",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1597",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1598",
+"category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1599",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1601",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1602",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1603",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1604",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HB 1605",
+"category": "Veterans & Military",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "HJR 93",
+"category": "Property Tax",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "SB 616",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T01:47:26Z",
+"bill": "SB 617",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
 }
 ]
