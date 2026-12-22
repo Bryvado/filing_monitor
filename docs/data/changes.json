@@ -1,41 +1,6 @@
 [
 {
 "ts": "2026-11-13T00:44:27Z",
-"bill": "HB 964",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Housing & Land Use"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 964",
-"category": "Housing & Land Use",
-"event": "caption_changed",
-"was": "Housing & Land Use"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 976",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 982",
-"category": "Criminal Justice & Public Safety",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1005",
-"category": "Energy & Utilities",
-"event": "text_posted",
-"was": "Property Tax"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
 "bill": "HB 1070",
 "category": "Transportation",
 "event": "text_posted",
@@ -6995,6 +6960,41 @@
 {
 "ts": "2026-12-22T01:47:26Z",
 "bill": "SB 617",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T15:46:42Z",
+"bill": "HB 1606",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T15:46:42Z",
+"bill": "HB 1607",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T15:46:42Z",
+"bill": "HB 1608",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T15:46:42Z",
+"bill": "HB 1609",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-22T15:46:42Z",
+"bill": "HB 1610",
 "category": "Transportation",
 "event": "new",
 "basis": "text"
