@@ -1,167 +1,6 @@
 [
 {
 "ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1070",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Taxes & State Budget"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1071",
-"category": "Transportation",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1073",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1074",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1075",
-"category": "Property Tax",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1076",
-"category": "Local Government & Special Districts",
-"event": "text_posted",
-"was": "Elections & Voting"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1095",
-"category": "Human Services & Family",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1098",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1099",
-"category": "Higher Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1101",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Housing & Land Use"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1103",
-"category": "Local Government & Special Districts",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1105",
-"category": "Firearms",
-"event": "text_posted",
-"was": "Criminal Justice & Public Safety"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1106",
-"category": "Property Tax",
-"event": "text_posted",
-"was": "Property Tax"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1107",
-"category": "Business, Finance & Insurance",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1109",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1110",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1111",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1112",
-"category": "Local Government & Special Districts",
-"event": "text_posted",
-"was": "Local Government & Special Districts"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1121",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Uncategorized"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1123",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1124",
-"category": "Public Education",
-"event": "text_posted",
-"was": "Public Education"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1125",
-"category": "Energy & Utilities",
-"event": "text_posted",
-"was": "Energy & Utilities"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
-"bill": "HB 1126",
-"category": "Labor & Occupations",
-"event": "text_posted",
-"was": "Labor & Occupations"
-},
-{
-"ts": "2026-11-13T00:44:27Z",
 "bill": "HB 1128",
 "category": "Health Care",
 "event": "text_posted",
@@ -6996,6 +6835,167 @@
 "ts": "2026-12-22T15:46:42Z",
 "bill": "HB 1610",
 "category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1572",
+"category": "Public Education",
+"event": "text_posted",
+"was": "Public Education"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1605",
+"category": "Veterans & Military",
+"event": "text_posted",
+"was": "Veterans & Military"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1611",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1612",
+"category": "Housing & Land Use",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1613",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1614",
+"category": "Higher Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1615",
+"category": "State Government & Ethics",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1616",
+"category": "Agriculture & Wildlife",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1617",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1618",
+"category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1619",
+"category": "Property Tax",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1620",
+"category": "Energy & Utilities",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1621",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1622",
+"category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1623",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HB 1624",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "HJR 94",
+"category": "Property Tax",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 618",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 619",
+"category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 620",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 621",
+"category": "Water & Environment",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 622",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-23T01:26:52Z",
+"bill": "SB 623",
+"category": "Business, Finance & Insurance",
 "event": "new",
 "basis": "text"
 }
