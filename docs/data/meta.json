@@ -1,16 +1,16 @@
 {
  "session": "90R",
- "total": 2217,
- "with_text": 2126,
+ "total": 2221,
+ "with_text": 2130,
  "by_category": {
   "Criminal Justice & Public Safety": 293,
   "Health Care": 266,
   "Public Education": 253,
-  "Local Government & Special Districts": 122,
+  "Local Government & Special Districts": 123,
   "Human Services & Family": 113,
+  "Transportation": 113,
   "State Government & Ethics": 112,
-  "Transportation": 111,
-  "Elections & Voting": 106,
+  "Elections & Voting": 107,
   "Labor & Occupations": 90,
   "Higher Education": 83,
   "Business, Finance & Insurance": 81,
@@ -32,6 +32,6 @@
   "Civil Rights & Discrimination": 9,
   "Uncategorized": 3
  },
- "checked": "2026-12-30T00:46:07Z",
- "last_change": "2026-12-30T00:46:07Z"
+ "checked": "2026-12-30T21:37:19Z",
+ "last_change": "2026-12-30T21:37:19Z"
 }

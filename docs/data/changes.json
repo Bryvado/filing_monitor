@@ -1,34 +1,6 @@
 [
 {
 "ts": "2026-11-13T21:40:17Z",
-"bill": "SB 345",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 346",
-"category": "State Government & Ethics",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 347",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 348",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
 "bill": "SB 349",
 "category": "Health Care",
 "event": "text_posted",
@@ -6996,6 +6968,34 @@
 "ts": "2026-12-30T00:46:07Z",
 "bill": "SB 624",
 "category": "Business, Finance & Insurance",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-30T21:37:19Z",
+"bill": "HB 1664",
+"category": "Elections & Voting",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-30T21:37:19Z",
+"bill": "HB 1665",
+"category": "Local Government & Special Districts",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-30T21:37:19Z",
+"bill": "HB 1666",
+"category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-30T21:37:19Z",
+"bill": "HB 1667",
+"category": "Transportation",
 "event": "new",
 "basis": "text"
 }
