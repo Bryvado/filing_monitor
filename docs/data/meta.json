@@ -1,7 +1,7 @@
 {
  "session": "90R",
- "total": 2224,
- "with_text": 2132,
+ "total": 2225,
+ "with_text": 2134,
  "by_category": {
   "Criminal Justice & Public Safety": 294,
   "Health Care": 267,
@@ -18,7 +18,7 @@
   "Energy & Utilities": 70,
   "Housing & Land Use": 69,
   "Water & Environment": 68,
-  "Taxes & State Budget": 62,
+  "Taxes & State Budget": 63,
   "Agriculture & Wildlife": 39,
   "Technology & Privacy": 36,
   "Courts & Civil Law": 35,
@@ -32,6 +32,6 @@
   "Civil Rights & Discrimination": 9,
   "Uncategorized": 3
  },
- "checked": "2026-12-31T17:16:38Z",
- "last_change": "2026-12-31T17:16:38Z"
+ "checked": "2026-12-31T22:42:31Z",
+ "last_change": "2026-12-31T22:42:31Z"
 }

@@ -1,27 +1,6 @@
 [
 {
 "ts": "2026-11-13T21:40:17Z",
-"bill": "SB 352",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 353",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Human Services & Family"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 354",
-"category": "Water & Environment",
-"event": "text_posted",
-"was": "Energy & Utilities"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
 "bill": "SB 355",
 "category": "Transportation",
 "event": "new",
@@ -6996,6 +6975,27 @@
 "ts": "2026-12-31T17:16:38Z",
 "bill": "HB 1670",
 "category": "Public Education",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-31T22:42:31Z",
+"bill": "HB 1669",
+"category": "Criminal Justice & Public Safety",
+"event": "text_posted",
+"was": "Criminal Justice & Public Safety"
+},
+{
+"ts": "2026-12-31T22:42:31Z",
+"bill": "HB 1669",
+"category": "Criminal Justice & Public Safety",
+"event": "caption_changed",
+"was": "Criminal Justice & Public Safety"
+},
+{
+"ts": "2026-12-31T22:42:31Z",
+"bill": "HB 1671",
+"category": "Taxes & State Budget",
 "event": "new",
 "basis": "text"
 }
