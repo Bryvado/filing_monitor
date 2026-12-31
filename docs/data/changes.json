@@ -1,27 +1,6 @@
 [
 {
 "ts": "2026-11-13T21:40:17Z",
-"bill": "SB 349",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 350",
-"category": "Health Care",
-"event": "text_posted",
-"was": "Health Care"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
-"bill": "SB 351",
-"category": "Housing & Land Use",
-"event": "text_posted",
-"was": "Housing & Land Use"
-},
-{
-"ts": "2026-11-13T21:40:17Z",
 "bill": "SB 352",
 "category": "Health Care",
 "event": "text_posted",
@@ -6996,6 +6975,27 @@
 "ts": "2026-12-30T21:37:19Z",
 "bill": "HB 1667",
 "category": "Transportation",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-31T17:16:38Z",
+"bill": "HB 1668",
+"category": "Health Care",
+"event": "new",
+"basis": "text"
+},
+{
+"ts": "2026-12-31T17:16:38Z",
+"bill": "HB 1669",
+"category": "Criminal Justice & Public Safety",
+"event": "new",
+"basis": "caption"
+},
+{
+"ts": "2026-12-31T17:16:38Z",
+"bill": "HB 1670",
+"category": "Public Education",
 "event": "new",
 "basis": "text"
 }
